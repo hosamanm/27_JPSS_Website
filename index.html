@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title id="app_title">Jeevana Pragathi Seva Samste</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/slider.js"></script>
+<script src="js/language.js"></script>
+
+</head>
+
+
+<body onload="setEnglish()">
+
+
+<!-- HEADER -->
+
+<header>
+
+<h1 id="app_title"></h1>
+<h1 id="ngo_heading"></h1>
+<p id="ngo_tagline"></p>
+
+
+<nav>
+
+<a href="index.html" id="home"></a>
+
+<a href="about.html" id="about_us"></a>
+
+<a href="programs.html" id="our_programs"></a>
+
+<a href="gallery.html" id="gallery"></a>
+
+<a href="donate.html" id="donate"></a>
+
+<a href="volunteer.html" id="volunteer"></a>
+
+<a href="reports.html" id="reports_and_certificates"></a>
+
+<a href="news.html" id="news"></a>
+
+<a href="contact.html" id="contact"></a>
+
+</nav>
+
+</header>
+
+
+
+<!-- IMAGE SLIDER -->
+
+<div class="slider">
+
+<img id="slideImage" src="images/slider1.jpg">
+
+</div>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<!-- NGO HEADING (FIXED) -->
+
+<h1 id="ngo_heading"></h1>
+
+<h2 id="home_intro_title"></h2>
+
+<p id="about_ngo_overview"></p>
+
+<p id="home_intro_text"></p>
+
+</section>
+
+
+
+<!-- IMPACT SECTION -->
+
+<section class="impact">
+
+<div class="impactBox">
+
+<h2>50+</h2>
+
+<p id="impact_programs"></p>
+
+</div>
+
+
+<div class="impactBox">
+
+<h2>1000+</h2>
+
+<p id="impact_beneficiaries"></p>
+
+</div>
+
+
+<div class="impactBox">
+
+<h2>Since 2006</h2>
+
+<p id="impact_service"></p>
+
+</div>
+
+</section>
+
+
+
+<!-- MISSION -->
+
+<section class="container">
+
+<div class="card">
+
+<h2 id="home_mission_title"></h2>
+
+<p id="home_mission_1"></p>
+<p id="home_mission_2"></p>
+<p id="home_mission_3"></p>
+<p id="home_mission_4"></p>
+<p id="home_mission_5"></p>
+<p id="home_mission_6"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2 id="home_vision_title"></h2>
+
+<p id="home_vision_1"></p>
+<p id="home_vision_2"></p>
+<p id="home_vision_3"></p>
+<p id="home_vision_4"></p>
+<p id="home_vision_5"></p>
+
+</div>
+
+</section>
+
+
+
+<!-- GOVERNMENT SCHEMES -->
+
+<section class="container">
+
+<div class="card">
+
+<h2 id="home_gov_title"></h2>
+
+<p id="res_gov_1"></p>
+<p id="res_gov_2"></p>
+<p id="res_gov_3"></p>
+<p id="res_gov_4"></p>
+<p id="res_gov_5"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2 id="home_training_title"></h2>
+
+<p id="res_tra_1"></p>
+<p id="res_tra_2"></p>
+<p id="res_tra_3"></p>
+<p id="res_tra_4"></p>
+<p id="res_tra_5"></p>
+
+</div>
+
+</section>
+
+
+
+<!-- AWARENESS -->
+
+<section class="container">
+
+<div class="card">
+
+<h2 id="home_awareness_title"></h2>
+
+<p id="res_art_1"></p>
+<p id="res_art_2"></p>
+<p id="res_art_3"></p>
+<p id="res_art_4"></p>
+<p id="res_art_5"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2 id="home_faq_title"></h2>
+
+
+<b id="home_faq_q1"></b>
+
+<p id="home_faq_a1"></p>
+
+
+<b id="home_faq_q2"></b>
+
+<p id="home_faq_a2"></p>
+
+
+<b id="home_faq_q3"></b>
+
+<p id="home_faq_a3"></p>
+
+
+<b id="home_faq_q4"></b>
+
+<p id="home_faq_a4"></p>
+
+</div>
+
+</section>
+
+
+
+<!-- CAMPAIGNS -->
+
+<section class="container">
+
+<div class="card">
+
+<h2 id="home_campaign_title"></h2>
+
+<p id="home_campaign_1"></p>
+<p id="home_campaign_2"></p>
+<p id="home_campaign_3"></p>
+<p id="home_campaign_4"></p>
+<p id="home_campaign_5"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2 id="home_volunteer_title"></h2>
+
+<p id="home_volunteer_text"></p>
+
+<a href="volunteer.html" class="btn">
+
+<span id="apply_now"></span>
+
+</a>
+
+</div>
+
+</section>
+
+
+
+<!-- DONATE -->
+
+<div class="center">
+
+<h2 id="home_donate_title"></h2>
+
+<p id="home_donate_text"></p>
+
+<a href="donate.html" class="btn">
+
+<span id="donate_now"></span>
+
+</a>
+
+</div>
+
+
+
+<!-- LANGUAGE SWITCH -->
+
+<div class="language">
+
+<h3 id="change_language"></h3>
+
+<button onclick="setEnglish()">
+
+<span id="language_english"></span>
+
+</button>
+
+
+<button onclick="setKannada()">
+
+<span id="language_kannada"></span>
+
+</button>
+
+</div>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3 id="ngo_title"></h3>
+
+
+<p>
+
+<span id="footer_address_1"></span><br>
+
+<span id="footer_address_2"></span><br>
+
+<span id="footer_address_3"></span><br>
+
+<span id="footer_address_4"></span>
+
+</p>
+
+
+<p id="footer_created"></p>
+
+</footer>
+
+
+</body>
+
+</html>
